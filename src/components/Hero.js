@@ -4,7 +4,7 @@ function HeroSection() {
       className="hero-section text-white d-flex align-items-center"
       style={{
         backgroundImage:
-          "url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80')", // nice food spread
+          "url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         height: "100vh",
