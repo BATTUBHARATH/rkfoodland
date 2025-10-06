@@ -13,7 +13,7 @@ function Categories() {
 
   return (
     <div className="container py-5">
-      <h2 className="fw-bold mb-4 text-center">Categories</h2>
+      <h2 className="fw-bold mb-4 text-center">Main Menu</h2>
       <div className="row g-4 justify-content-center">
         {categories.map((cat, index) => (
           <div className="col-6 col-md-4 col-lg-2" key={index}>
